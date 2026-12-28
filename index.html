@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheet Figs Pro · Daily Racing Sheet</title>
+</head>
+<body>
+<div id="sfp-new">
+<style>
+#sfp-new{--ink:#102237;--deep:#0d1e2d;--paper:#f6f7f3;--white:#fff;--green:#0b6c51;--mint:#a5e9c9;--gold:#f3cc73;--muted:#526476;--line:#d9e1e3;background:var(--paper);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;text-align:left;overflow:hidden;width:100%}
+#sfp-new *{box-sizing:border-box}#sfp-new a{text-decoration:none;color:inherit}#sfp-new a:focus-visible,#sfp-new summary:focus-visible{outline:3px solid #b77900;outline-offset:4px}
+#sfp-new h1,#sfp-new h2,#sfp-new h3,#sfp-new p,#sfp-new figure{margin:0}#sfp-new h1,#sfp-new h2,#sfp-new h3{line-height:1.12;letter-spacing:-.035em}#sfp-new h2{font-size:clamp(28px,4.2vw,48px)}#sfp-new h3{font-size:22px}#sfp-new p{color:var(--muted)}
+#sfp-new .wrap{width:min(1190px,92%);margin:0 auto}#sfp-new .section{padding:64px 0}#sfp-new .eyebrow{font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+#sfp-new .top{background:var(--deep);color:#fff;border-bottom:1px solid #314555}#sfp-new .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;flex-wrap:wrap}#sfp-new .logo{display:flex;align-items:center;gap:11px;font-weight:850;font-size:22px;line-height:1.1}#sfp-new .logo-mark{display:grid;place-items:center;background:var(--mint);color:var(--deep);width:42px;height:42px;border-radius:10px;font-size:19px;font-weight:900}#sfp-new .logo small{display:block;font-size:11px;color:#b5c4ce;letter-spacing:.13em;margin-top:6px;text-transform:uppercase}
+#sfp-new .links{display:flex;gap:22px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:14px}#sfp-new .links a:hover{color:var(--mint)}#sfp-new .btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;line-height:1.35;border-radius:7px;padding:13px 21px;font-weight:800;transition:filter .18s,transform .18s;cursor:pointer}#sfp-new .btn:hover{filter:brightness(1.06);transform:translateY(-1px)}#sfp-new .gold{background:var(--gold);color:#1b2833!important}#sfp-new .green{background:var(--green);color:#fff!important}#sfp-new .outline{border:1px solid currentColor;color:inherit}
+#sfp-new .hero{background:radial-gradient(ellipse at 85% 10%,#204b48,transparent 58%),var(--deep);color:#fff;padding:74px 0 68px}#sfp-new .hero .eyebrow,#sfp-new .dark .eyebrow{color:var(--mint)}#sfp-new .hero-inner{max-width:780px}#sfp-new h1{font-size:clamp(44px,6vw,80px);letter-spacing:-.055em}#sfp-new h1 em{color:var(--mint);font-style:normal}#sfp-new .hero p{color:#c7d4dc}#sfp-new .lead{font-size:19px;margin-top:22px;max-width:660px}#sfp-new .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}#sfp-new .note{font-size:13px;margin-top:14px}
+#sfp-new .strip{background:#fff;border-bottom:1px solid var(--line)}#sfp-new .strip-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}#sfp-new .strip-grid div{padding:22px 12px;border-right:1px solid var(--line)}#sfp-new .strip-grid div:last-child{border:0}#sfp-new .strip-grid strong{display:block;color:var(--green);font-size:26px;line-height:1.3}#sfp-new .strip-grid span{display:block;font-size:13px;color:var(--muted);font-weight:700}
+#sfp-new .intro{max-width:680px;font-size:17px;margin-top:14px}#sfp-new .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}#sfp-new .feature{background:#fff;border:1px solid var(--line);border-radius:11px;padding:24px}#sfp-new .feature h3{margin-bottom:10px}#sfp-new .feature p{font-size:15px}#sfp-new .feature .label{display:inline-block;background:#e4f3ea;color:#0c6b4e;border-radius:5px;font-size:11px;letter-spacing:.07em;font-weight:800;padding:5px 9px;margin-bottom:12px}
+#sfp-new .sample{background:#e9eeed;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}#sfp-new .sample-head{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;flex-wrap:wrap}#sfp-new .sample-head .intro{max-width:690px}
+#sfp-new .example-card{margin-top:26px;background:#fff;border:1px solid #cbd7d7;border-radius:13px;padding:34px 28px;text-align:center;box-shadow:0 10px 30px rgba(16,34,55,.06)}#sfp-new .example-card h3{font-size:26px;margin-bottom:10px}#sfp-new .example-card p{max-width:620px;margin:0 auto 22px;font-size:16px}#sfp-new .example-card .actions{justify-content:center;margin-top:0}
+#sfp-new .source-note{margin-top:13px;font-size:13px}
+#sfp-new .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}#sfp-new .step{border-top:3px solid var(--green);padding-top:18px}#sfp-new .step .eyebrow{margin-bottom:8px}#sfp-new .step h3{margin-bottom:9px}#sfp-new .how{background:#fff}
+#sfp-new .faq{max-width:880px}#sfp-new .faq details{border-bottom:1px solid var(--line)}#sfp-new .faq details:last-child{border-bottom:0}#sfp-new .faq details summary{cursor:pointer;font-weight:800;padding:16px 0;color:var(--ink);font-size:17px}#sfp-new .faq details p{padding:0 0 18px}
+#sfp-new .dark{background:radial-gradient(ellipse at 100% 0,#225346,transparent 50%),var(--deep);color:#fff}#sfp-new .buy-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}#sfp-new .dark p{color:#c8d5dd}#sfp-new .purchase{padding:25px;border:1px solid #56756c;border-radius:12px;background:#16332f;text-align:center}#sfp-new .price{font-size:60px;font-weight:900;letter-spacing:-.05em;line-height:1.1;color:var(--gold)}#sfp-new .purchase .btn{display:flex;margin-top:15px}#sfp-new footer{padding:24px 0;font-size:12px;color:#c2cdd6;background:var(--deep);border-top:1px solid #3b4d5b}
+@media(max-width:850px){
+#sfp-new .buy-grid{grid-template-columns:1fr;gap:28px}#sfp-new .features{grid-template-columns:1fr 1fr}#sfp-new .section,#sfp-new .hero{padding:48px 0}#sfp-new .links{gap:14px}}
+@media(max-width:520px){
+#sfp-new .features,#sfp-new .steps{grid-template-columns:1fr}#sfp-new .strip-grid{grid-template-columns:repeat(3,1fr)}#sfp-new .strip-grid div{border-bottom:1px solid var(--line)}#sfp-new .nav{gap:13px}#sfp-new .actions .btn{width:100%}#sfp-new .example-card{padding:26px 18px}}
+/* Mobile fixes: desktop rules above are unchanged */
+#sfp-new{overflow-wrap:break-word}
+#sfp-new img,#sfp-new video,#sfp-new svg{max-width:100%;height:auto}
+#sfp-new iframe,#sfp-new embed,#sfp-new object{max-width:100%}
+#sfp-new .buy-grid>*,#sfp-new .sample-head>*,#sfp-new .steps>*,#sfp-new .features>*{min-width:0}
+#sfp-new .menu-toggle{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+#sfp-new .menu-btn{display:none}
+@media(max-width:760px){
+#sfp-new .nav{align-items:center;gap:12px 16px;padding:12px 0}
+#sfp-new .logo{font-size:20px}
+#sfp-new .menu-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:10px 16px;border:1px solid #56756c;border-radius:7px;color:#fff;font-weight:800;font-size:16px;line-height:1;cursor:pointer}
+#sfp-new .menu-toggle:focus-visible+.menu-btn{outline:3px solid #b77900;outline-offset:3px}
+#sfp-new .links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;font-size:16px;padding-bottom:6px}
+#sfp-new .menu-toggle:checked~.links{display:flex}
+#sfp-new .links a:not(.btn){display:flex;align-items:center;min-height:44px;padding:10px 0;border-top:1px solid #314555}
+#sfp-new .links .btn{margin-top:12px;width:100%}
+}
+@media(max-width:520px){
+#sfp-new h1{font-size:42px}
+#sfp-new .strip-grid{grid-template-columns:1fr}
+#sfp-new .strip-grid div{border-right:0;border-bottom:1px solid var(--line)}
+#sfp-new .strip-grid div:last-child{border-bottom:0}
+#sfp-new .strip-grid span,#sfp-new .feature p,#sfp-new .example-card p,#sfp-new .note,#sfp-new .source-note,#sfp-new .faq details p,#sfp-new .step p,#sfp-new footer,#sfp-new .dark p,#sfp-new .purchase p{font-size:16px}
+#sfp-new .eyebrow,#sfp-new .feature .label,#sfp-new .logo small{font-size:14px}
+#sfp-new .faq details summary{font-size:18px;min-height:44px}
+#sfp-new .purchase .btn{width:100%}
+}
+</style>
+
+<header class="top"><div class="wrap nav"><a href="#sfp-new" class="logo"><span class="logo-mark">SF</span><span>Sheet Figs Pro<small>5th Street Racing</small></span></a><input type="checkbox" id="sfp-menu" class="menu-toggle" aria-label="Show navigation menu"><label for="sfp-menu" class="menu-btn">Menu</label><nav aria-label="Website navigation" class="links"><a href="#sfp-features">What's new</a><a href="#sfp-faq">FAQ</a><a href="https://www.paypal.com/ncp/payment/MD3G23EBZMNSU" class="btn gold">Buy today's sheet · $5.99</a></nav></div></header>
+
+<main>
+<section class="hero"><div class="wrap"><div class="hero-inner"><div class="eyebrow">Daily Racing Sheet V19 · 5th Street Racing</div><h1>Get race-day ready.<br><em>See the form clearly.</em></h1><p class="lead">Ready-to-read daily Racing Sheets with historical Sheet Figure graphs, running lines, and cross-track comparisons in one printable PDF. No software or data uploads required—cards favor fewer maidens and more dirt and all-weather racing.</p><div class="actions"><a class="btn gold" href="https://www.paypal.com/ncp/payment/MD3G23EBZMNSU">Buy today's Racing Sheet · $5.99</a></div><p class="note">Instant PayPal checkout</p></div></div></section>
+
+<div class="strip"><div class="wrap strip-grid"><div><strong>6</strong><span>Historical starts per horse when available</span></div><div><strong>Full card</strong><span>Printable Racing Sheet</span></div><div><strong>$5.99</strong><span>Daily Racing Sheet PDF</span></div></div></div>
+
+<section class="section" id="sfp-features"><div class="wrap"><div class="eyebrow">Built for today's handicapper</div><h2>What you get with each Racing Sheet.</h2><p class="intro">Every daily Racing Sheet is prepared for you. Get the figures, running-line information and historical graphs in one convenient report, ready for race-day review. We prioritize cards with fewer maiden races and a greater share of dirt and all-weather events.</p>
+<div class="features">
+<article class="feature"><div class="label">Historical graphs</div><h3>One horse. One graph.</h3><p>Review up to six actual race performances in chronological order. Spot improving, declining or inconsistent form without a projected figure cluttering the chart.</p></article>
+<article class="feature"><div class="label">Selected race cards</div><h3>Fewer maidens. More established form.</h3><p>Daily cards are selected with an emphasis on fewer maiden races and more dirt and all-weather events. See past performances from different tracks together in the same report.</p></article>
+<article class="feature"><div class="label">Comparable figures</div><h3>Compare different distances</h3><p>Study past performances across distances, surfaces and classes using a consistent figure presentation rather than relying on finishing position alone.</p></article>
+<article class="feature"><div class="label">Clearer report</div><h3>Read the races faster</h3><p>Clean race headers, clearly labeled historical starts, running-line details and a graph for each horse in a printable race-by-race layout.</p></article>
+<article class="feature"><div class="label">Actual history</div><h3>Keep the focus on form</h3><p>Historical charts display completed races only. Examine what a horse has actually done without a projected figure distracting you from the form.</p></article>
+<article class="feature"><div class="label">Proprietary analysis</div><h3>Made for race-day review</h3><p>Each daily sheet brings together race information and proprietary Sheet Figures, already prepared for you in one easy-to-read PDF.</p></article>
+</div></div></section>
+
+<section class="section sample" id="sfp-example"><div class="wrap">
+<div class="sample-head">
+  <div>
+    <div class="eyebrow">Explore the actual Racing Sheet</div>
+    <h2>View an Example Racing Sheet.</h2>
+    <p class="intro">See the exact layout, historical Sheet Figure graphs, running lines, and adjustments included in every daily V19 full-card PDF report before you purchase.</p>
+  </div>
+  <a class="btn gold" href="https://www.paypal.com/ncp/payment/MD3G23EBZMNSU">Buy full daily card · $5.99</a>
+</div>
+
+<div class="example-card">
+  <h3>V19 Sample Sheet</h3>
+  <p>Open the full sample PDF hosted on Proton Drive to zoom in, review every race, and see how the Sheet Figures and graphs look on your device.</p>
+  <div class="actions">
+    <a class="btn green" href="https://drive.proton.me/urls/QQYBP9509R#SZ9zxZBcsdvg" target="_blank" rel="noopener noreferrer">Open Example Sheet PDF</a>
+  </div>
+</div>
+<p class="source-note">Opens securely in a new tab via Proton Drive. Lower Sheet Figures indicate stronger historical performances.</p>
+</div></section>
+
+<section class="section how"><div class="wrap"><div class="eyebrow">How to use your daily sheet</div><h2>Buy it. Read it. Be race-day ready.</h2><div class="steps"><article class="step"><div class="eyebrow">Step 1</div><h3>Get the daily PDF</h3><p>Purchase your daily Racing Sheet for $5.99 through the PayPal checkout. The report is prepared for you.</p></article><article class="step"><div class="eyebrow">Step 2</div><h3>Review every race</h3><p>See the race distance, surface, horse numbers, historical figures and individual form graphs all in one place.</p></article><article class="step"><div class="eyebrow">Step 3</div><h3>Compare the field</h3><p>Study recent form, consistency and past performances. Read on your device or print the PDF for your own race-day notes.</p></article></div><div class="actions"><a href="https://www.paypal.com/ncp/payment/MD3G23EBZMNSU" class="btn green">Buy the daily Racing Sheet · $5.99</a></div></div></section>
+
+<section class="section" id="sfp-faq"><div class="wrap faq"><div class="eyebrow">Frequently asked questions</div><h2>Know what you're getting.</h2><div style="margin-top:20px">
+<details><summary>Is the sample a real Racing Sheet?</summary><p>Yes. The example sheet link opens a real V19 full-card report PDF so you can inspect the exact format before purchasing.</p></details>
+<details><summary>How are daily race cards selected?</summary><p>We favor cards with fewer maiden races and more dirt or all-weather races, where practical. Maiden and turf races may still appear, depending on the available card. Each daily edition covers the race card offered for sale.</p></details>
+<details><summary>Do I need any racing data or special software?</summary><p>No. You are purchasing the finished daily Racing Sheet as a PDF. Simply open the report with a PDF reader or your web browser. No uploads, calculations or special handicapping software are required.</p></details>
+<details><summary>How many past performances can I see?</summary><p>Up to six completed races per horse, when valid history is available.</p></details>
+<details><summary>Are lower figures better?</summary><p>Lower Sheet Figures indicate stronger historical performances. They are a tool for studying past form, not a guarantee of a future result.</p></details>
+<details><summary>What is included in the $5.99 purchase?</summary><p>Your $5.99 purchase is for the daily Racing Sheet PDF, not the software. Follow the checkout instructions to access your purchased sheet.</p></details>
+</div></div></section>
+
+<section class="section dark"><div class="wrap buy-grid"><div><div class="eyebrow">The all-new daily Racing Sheet</div><h2>Make the Racing Sheet part of your race day.</h2><p class="intro">Get a ready-to-use daily Racing Sheet for just $5.99. Study the horse-by-horse graphs, compare the field and read the complete report at your own pace.</p></div><div class="purchase"><div class="price">$5.99</div><p>Daily Racing Sheet · PDF</p><a class="btn gold" href="https://www.paypal.com/ncp/payment/MD3G23EBZMNSU">Buy today's Racing Sheet with PayPal</a><p class="note">One simple checkout</p></div></div></section>
+</main>
+
+<footer><div class="wrap">© 2026 5th Street Racing · Sheet Figs Pro. Historical figures are informational and do not guarantee race outcomes.</div></footer>
+</div>
+<script>
+document.querySelectorAll('#sfp-new .links a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('sfp-menu').checked=false;});});
+</script>
+</body>
+</html>
